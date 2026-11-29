@@ -2093,6 +2093,158 @@
 }
 
 /* ══════════════════════════════════════════════════════════════
+   PAST EVENTS GALLERY — button tiles, band labels, accessible lightbox
+   Joins the brand .gallery-* grid (above) with an accessible lightbox.
+   Markup: snippets/gallery-component.html   JS: js/gallery.js
+   data-testid: gallery-section, gallery-grid, gallery-item,
+                gallery-lightbox, gallery-lightbox-img, -caption,
+                -prev, -next, -close
+   ══════════════════════════════════════════════════════════════ */
+
+.gallery-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Clickable tile rendered as a <button> */
+button.gallery-item {
+  border: none;
+  background: none;
+  padding: 0;
+  width: 100%;
+  font: inherit;
+  text-align: inherit;
+}
+
+/* Inner needs block for the padding-bottom aspect-ratio box (tiles use <span>) */
+.gallery-item-inner {
+  display: block;
+}
+
+.gallery-item:focus-visible {
+  outline: 3px solid var(--color-salmon);
+  outline-offset: 3px;
+}
+
+/* Sub-group label within a gallery section */
+.gallery-band + .gallery-band {
+  margin-top: 40px;
+}
+
+.gallery-band-label {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--color-salmon-text);
+  margin: 0 0 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(184, 74, 50, 0.18);
+}
+
+/* ── Accessible lightbox (completes the minimal .gallery-lightbox above) ── */
+.gallery-lightbox[hidden] {
+  display: none;
+}
+
+.gallery-lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+/* Override the minimal inner defined earlier: flex row with side nav */
+.gallery-lightbox-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: min(92vw, 1100px);
+  width: 100%;
+  max-height: none;
+  padding: 0 8px;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.gallery-lightbox-figure {
+  flex: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.gallery-lightbox-img {
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  border-radius: var(--radius-md);
+  display: block;
+  object-fit: contain;
+}
+
+.gallery-lightbox-caption {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.72);
+  text-align: center;
+  font-style: italic;
+  line-height: 1.5;
+  max-width: 640px;
+}
+
+.gallery-lightbox-close,
+.gallery-lightbox-prev,
+.gallery-lightbox-next {
+  all: unset;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: background 0.2s ease;
+}
+
+.gallery-lightbox-close:hover,
+.gallery-lightbox-prev:hover,
+.gallery-lightbox-next:hover {
+  background: rgba(248, 164, 145, 0.5);
+}
+
+.gallery-lightbox-close:focus-visible,
+.gallery-lightbox-prev:focus-visible,
+.gallery-lightbox-next:focus-visible {
+  outline: 3px solid var(--color-salmon);
+  outline-offset: 2px;
+}
+
+/* Override the minimal close (top-right) with corner placement for this layout */
+.gallery-lightbox-close {
+  position: absolute;
+  top: -52px;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  font-size: 24px;
+}
+
+@media (max-width: 600px) {
+  .gallery-lightbox-inner { gap: 6px; padding: 0 4px; }
+  .gallery-lightbox-prev,
+  .gallery-lightbox-next { width: 36px; height: 36px; font-size: 22px; }
+  .gallery-lightbox-close { top: -44px; }
+}
+
+/* ══════════════════════════════════════════════════════════════
    FULL-WIDTH IMAGE CAROUSEL
    Usage: .carousel > .carousel-slide(s) + .carousel-dots
    JS: toggle .is-active on slides; update dot widths via data attrs or JS
