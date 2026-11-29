@@ -6211,10 +6211,3 @@
   .erh-workbook-cover { position: static; max-width: 260px; margin: 0 auto; }
   .erh-together { flex-direction: column; text-align: center; gap: 24px; padding: 32px 28px; }
 }
-
-
-/* Tighten vertical rhythm between About-page content sections (Nov 29) */
-body[data-page="about"] { --section-pad-v: 64px; }
-@media (max-width: 760px) {
-  body[data-page="about"] { --section-pad-v: 44px; }
-}
