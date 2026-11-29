@@ -1,0 +1,64 @@
+<!-- =============================================================
+     GALLERY COMPONENT (reusable) — no more hiding
+     Thumbnail grid with hover overlay + accessible lightbox.
+     Requires: css/global.css, css/components.css, js/gallery.js
+     (add  <script src="/js/gallery.js"></script>  before </body>)
+
+     Structure:
+       <section class="gallery-section"> ... </section>   one per event
+         .gallery-inner                                   max-width wrapper
+           .gallery-header (.gallery-eyebrow + .gallery-title)
+           .gallery-band (repeatable sub-group)
+             .gallery-band-label   (optional sub-heading; omit for single band)
+             .gallery-grid > .gallery-item (button) ...
+         .gallery-lightbox          (one per section)
+
+     Each .gallery-item button carries:
+       data-gallery-full     full-size image URL (shown in lightbox)
+       data-gallery-alt      alt text for the full image
+       data-gallery-caption  caption HTML under the full image
+     Thumb: 800x600 (4:3) in /images/.../thumbs/   Full: <=1600px long edge
+     ============================================================= -->
+<section class="gallery-section" data-testid="gallery-EVENTSLUG" aria-labelledby="EVENTSLUG-title">
+  <div class="gallery-inner">
+    <div class="gallery-header">
+      <div class="gallery-eyebrow">Community</div>
+      <h2 class="gallery-title" id="EVENTSLUG-title">Event Title</h2>
+    </div>
+
+    <div class="gallery-band">
+      <div class="gallery-band-label">Group Label</div>   <!-- optional -->
+      <div class="gallery-grid" role="list" data-testid="gallery-grid">
+
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/EVENTSLUG/photo-01.jpg"
+                data-gallery-caption="Caption text. &middot; no more hiding&#8482;"
+                data-gallery-alt="Describe the photo"
+                aria-label="View larger photo — Describe the photo">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/EVENTSLUG/thumbs/photo-01.jpg"
+                 alt="Describe the photo" width="800" height="600" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+
+        <!-- repeat .gallery-item for each photo -->
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="gallery-lightbox" data-testid="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="gallery-lightbox-backdrop" data-gallery-close></div>
+    <div class="gallery-lightbox-inner">
+      <button class="gallery-lightbox-prev" type="button" aria-label="Previous photo">&#8249;</button>
+      <figure class="gallery-lightbox-figure">
+        <img class="gallery-lightbox-img" alt="">
+        <figcaption class="gallery-lightbox-caption"></figcaption>
+      </figure>
+      <button class="gallery-lightbox-next" type="button" aria-label="Next photo">&#8250;</button>
+      <button class="gallery-lightbox-close" type="button" aria-label="Close viewer">&times;</button>
+    </div>
+  </div>
+</section>
