@@ -455,12 +455,12 @@
 }
 
 .about-sig {
-  font-family: var(--font-serif);
-  font-size: 22px;
-  color: var(--color-sage-text);
-  font-style: italic;
-  margin-top: var(--space-xs);
-  margin-bottom: var(--space-lg);
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  margin-top: var(--space-sm);
+  margin-bottom: 0;
 }
 
 /* ── BIO / STORY SECTIONS (about page alternating layout) ── */
