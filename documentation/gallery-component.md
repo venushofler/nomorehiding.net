@@ -33,8 +33,8 @@ section.gallery-section            one per event (carries its own lightbox)
 The `<img>` inside uses the **thumb**; the lightbox uses `data-gallery-full`.
 
 ## Image prep
-- **Thumb:** 800 x 600 (4:3), `object-fit: cover`, biased slightly to the top so
-  faces survive the crop. Store in `images/past-events/<event>/thumbs/`.
+- **Thumb:** max 800px wide, **natural aspect ratio (no crop)** — the grid is
+  masonry, so heads/subjects are never cut off. Store in `images/past-events/<event>/thumbs/`.
 - **Full:** longest edge <= 1600px, progressive JPEG, quality ~85.
   Store in `images/past-events/<event>/`.
 - Slugs: `<group>-NN` (e.g. `celebration-01`, `gathering-07`).

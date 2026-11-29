@@ -2106,6 +2106,36 @@
   margin: 0 auto;
 }
 
+/* Masonry layout — tiles keep each photo's natural aspect ratio so heads
+   and subjects are never cropped (overrides the uniform .gallery-grid above) */
+.gallery-grid {
+  display: block;
+  columns: 3;
+  column-gap: 16px;
+  grid-template-columns: none;
+}
+
+@media (max-width: 768px) { .gallery-grid { columns: 2; } }
+@media (max-width: 480px) { .gallery-grid { columns: 1; } }
+
+.gallery-item {
+  display: block;
+  width: 100%;
+  margin: 0 0 16px;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+}
+
+.gallery-item-inner {
+  padding-bottom: 0;
+}
+
+.gallery-item-inner img {
+  position: static;
+  width: 100%;
+  height: auto;
+}
+
 /* Clickable tile rendered as a <button> */
 button.gallery-item {
   border: none;
