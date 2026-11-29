@@ -455,12 +455,12 @@
 }
 
 .about-sig {
-  font-family: var(--font-serif);
-  font-size: 22px;
-  color: var(--color-sage-text);
-  font-style: italic;
-  margin-top: var(--space-xs);
-  margin-bottom: var(--space-lg);
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  margin-top: var(--space-sm);
+  margin-bottom: 0;
 }
 
 /* ── BIO / STORY SECTIONS (about page alternating layout) ── */
@@ -6210,4 +6210,11 @@
   .erh-workbook-inner { grid-template-columns: 1fr; gap: 32px; }
   .erh-workbook-cover { position: static; max-width: 260px; margin: 0 auto; }
   .erh-together { flex-direction: column; text-align: center; gap: 24px; padding: 32px 28px; }
+}
+
+
+/* Tighten vertical rhythm between About-page content sections (Nov 29) */
+body[data-page="about"] { --section-pad-v: 64px; }
+@media (max-width: 760px) {
+  body[data-page="about"] { --section-pad-v: 44px; }
 }
