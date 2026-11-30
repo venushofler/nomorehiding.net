@@ -5749,6 +5749,23 @@ button.gallery-item {
 .cta-banner .cta-title,
 .cta-banner .cta-eyebrow { color: var(--color-white); }
 
+/* Coral CTA band — matches the .cta-band treatment (salmon gradient, dark text) */
+.cta-banner {
+  background: linear-gradient(135deg, #FBB6A5 0%, var(--color-salmon) 100%);
+  color: var(--color-charcoal);
+}
+.cta-banner .cta-title,
+.cta-banner .cta-eyebrow { color: var(--color-charcoal); }
+.cta-banner .cta-subtitle { color: rgba(74, 74, 74, 0.72); }
+.cta-banner .btn--ghost {
+  color: var(--color-charcoal);
+  border-bottom-color: rgba(74, 74, 74, 0.4);
+}
+.cta-banner .btn--ghost:hover {
+  color: var(--color-charcoal);
+  border-bottom-color: var(--color-charcoal);
+}
+
 /* dark buttons on the coral CTA band (variants used across pages) */
 .cta-band .btn--primary,
 .cta-band .btn--primary:hover,
