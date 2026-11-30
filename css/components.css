@@ -1704,6 +1704,11 @@
   gap: 10px;
 }
 
+.footer-links .footer-sublink {
+  padding-left: 14px;
+  font-size: 13px;
+}
+
 .footer-links a,
 .footer-col-links a {
   font-size: 14px;
@@ -1757,6 +1762,75 @@
     grid-template-columns: 1fr 1fr;
     gap: 36px;
   }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   EVENTS SUB-NAV (dropdown on desktop, indented item on mobile)
+   ══════════════════════════════════════════════════════════════ */
+.nav-dropdown-wrap { position: relative; display: inline-flex; align-items: center; }
+.nav-dropdown-wrap > a::after {
+  content: "\25BE";
+  font-size: 9px;
+  margin-left: 6px;
+  position: relative;
+  top: -1px;
+}
+.nav-dropdown-wrap::after {          /* transparent hover bridge */
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: -14px;
+  right: -14px;
+  height: 14px;
+}
+.nav-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  min-width: 210px;
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-light);
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 28px rgba(74, 74, 74, 0.12);
+  padding: 8px 0;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%) translateY(6px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+  z-index: 100;
+}
+.nav-dropdown-wrap:hover .nav-dropdown,
+.nav-dropdown-wrap:focus-within .nav-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+.nav-links .nav-dropdown a {
+  display: block;
+  white-space: nowrap;
+  padding: 11px 22px;
+  border-bottom: none;
+}
+.nav-links .nav-dropdown a:hover {
+  background: var(--color-gray-light);
+  color: var(--color-salmon-text);
+}
+.nav-links .nav-dropdown a.active {
+  border-bottom: none;
+}
+.nav-mobile .nav-mobile-sub {
+  padding-left: 24px;
+  font-size: 11px;
+  position: relative;
+}
+.nav-mobile .nav-mobile-sub::before {
+  content: "\203A";
+  position: absolute;
+  left: 8px;
+  color: var(--color-salmon);
+  font-size: 14px;
 }
 
 @media (max-width: 768px) {
@@ -3779,6 +3853,11 @@ button.gallery-item {
 
 .flyer-cta-wrap {
   text-align: center;
+}
+
+/* Space the stacked CTA buttons (wrap on mobile, sit inline on desktop) */
+.flyer-cta-wrap .btn {
+  margin: 6px;
 }
 
 /* Responsive */
