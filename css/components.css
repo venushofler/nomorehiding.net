@@ -3781,6 +3781,11 @@ button.gallery-item {
   text-align: center;
 }
 
+/* Space the stacked CTA buttons (wrap on mobile, sit inline on desktop) */
+.flyer-cta-wrap .btn {
+  margin: 6px;
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .flyer-grid {
