@@ -110,6 +110,7 @@
         <a href="/start-here/">Start Here</a>
         <a href="/about/">About</a>
         <a href="/events/">Events</a>
+        <a href="/events/past-events/" class="footer-sublink">Past Events Gallery</a>
         <a href="/blog/">Blog</a>
         <a href="/community-partners/">Community Partners</a>
         <a href="/eldercare-hub/">Eldercare Hub</a>

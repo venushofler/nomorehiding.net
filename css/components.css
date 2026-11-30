@@ -1704,6 +1704,11 @@
   gap: 10px;
 }
 
+.footer-links .footer-sublink {
+  padding-left: 14px;
+  font-size: 13px;
+}
+
 .footer-links a,
 .footer-col-links a {
   font-size: 14px;
