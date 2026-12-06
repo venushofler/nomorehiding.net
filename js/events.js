@@ -37,16 +37,16 @@
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=1407+S.+Main+Chapel+Way+Gambrills+MD',
     }],
 
-    /* November 28, 2026 — month index 10 */
-    '2026-10-28': [{
-      title:       'Friendsgiving @ The Winery',
-      subtitle:    'An Evening of Gratitude, Connection & Celebration',
+    /* May 30, 2027 — month index 4 */
+    '2027-4-30': [{
+      title:       'Honoring Those Who Care',
+      subtitle:    'A Family Caregiver Appreciation Reception',
       color:       'sage',
-      time:        '1:00 – 4:00 PM',
+      time:        '1:00 – 3:00 PM',
       location:    'The Winery at Bull Run',
       address:     '15950 Lee Highway, Centreville, VA 20120',
-      description: 'This event has been postponed. After coordinating with the winery, we are rescheduling our gathering for a later date — a new date will be announced soon. All refunds have been processed. Thank you for your understanding and continued support.',
-      seats:       'Postponed',
+      description: 'An afternoon of appreciation, recognition and connection, honoring the family caregivers in our community. Nomination and invitation details coming soon.',
+      seats:       'Save the Date',
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=15950+Lee+Highway+Centreville+VA+20120',
     }],
     
@@ -224,15 +224,15 @@
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=1407+S.+Main+Chapel+Way+Gambrills+MD',
     },
     {
-      date:        new Date(2026, 10, 28),  /* Nov 28 2026 */
-      title:       'Friendsgiving @ The Winery',
-      subtitle:    'An Evening of Gratitude, Connection & Celebration',
+      date:        new Date(2027, 4, 30),  /* May 30 2027 */
+      title:       'Honoring Those Who Care',
+      subtitle:    'A Family Caregiver Appreciation Reception',
       color:       'sage',
-      time:        '1:00 – 4:00 PM',
+      time:        '1:00 – 3:00 PM',
       location:    'The Winery at Bull Run',
       address:     '15950 Lee Highway, Centreville, VA 20120 · Ph: 703-815-2233',
-      description: 'This event has been postponed. After coordinating with the winery, we are rescheduling our gathering for a later date — a new date will be announced soon. All refunds have been processed. Thank you for your understanding and continued support.',
-      seats:       'Postponed',
+      description: 'An afternoon of appreciation, recognition and connection, honoring the family caregivers in our community. Nomination and invitation details coming soon.',
+      seats:       'Save the Date',
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=15950+Lee+Highway+Centreville+VA+20120',
     },
   ];
