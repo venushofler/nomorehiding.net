@@ -4053,6 +4053,41 @@ button.gallery-item {
   align-items: center;
 }
 
+/* Coming-soon note + disabled details button (save-the-date events) */
+.upcoming-event-note {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 8px 14px;
+  background: #FDF1EC;
+  border-left: 3px solid var(--color-salmon);
+  border-radius: var(--radius-sm);
+  color: var(--color-salmon-text);
+  font-size: 13px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.cal-list-event-note {
+  display: inline-block;
+  margin: 4px 0 6px;
+  padding: 5px 10px;
+  background: #FDF1EC;
+  border-left: 3px solid var(--color-salmon);
+  border-radius: var(--radius-sm);
+  color: var(--color-salmon-text);
+  font-size: 12px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.upcoming-event-details-link.is-disabled {
+  border-color: #d9d9d9;
+  color: var(--color-muted);
+  cursor: not-allowed;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
 .upcoming-events-empty {
   text-align: center;
   padding: 60px 0;
