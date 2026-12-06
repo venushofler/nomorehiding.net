@@ -37,16 +37,18 @@
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=1407+S.+Main+Chapel+Way+Gambrills+MD',
     }],
 
-    /* November 28, 2026 — month index 10 */
-    '2026-10-28': [{
-      title:       'Friendsgiving @ The Winery',
-      subtitle:    'An Evening of Gratitude, Connection & Celebration',
+    /* May 30, 2027 — month index 4 */
+    '2027-4-30': [{
+      title:       'Honoring Those Who Care',
+      subtitle:    'A Family Caregiver Appreciation Reception',
       color:       'sage',
-      time:        '1:00 – 4:00 PM',
+      time:        '1:00 – 3:00 PM',
       location:    'The Winery at Bull Run',
       address:     '15950 Lee Highway, Centreville, VA 20120',
-      description: 'This event has been postponed. After coordinating with the winery, we are rescheduling our gathering for a later date — a new date will be announced soon. All refunds have been processed. Thank you for your understanding and continued support.',
-      seats:       'Postponed',
+      description: 'An afternoon of appreciation, recognition and connection, honoring the family caregivers in our community.',
+      note:        'Nomination and invitation details coming soon.',
+      comingSoon:  true,
+      seats:       'Save the Date',
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=15950+Lee+Highway+Centreville+VA+20120',
     }],
     
@@ -131,6 +133,8 @@
             + '</div>' : '';
         var descHtml   = ev.description
           ? '<div class="cal-list-event-desc">' + escHtml(ev.description) + '</div>' : '';
+        var noteHtml   = ev.note
+          ? '<div class="cal-list-event-note" data-testid="cal-list-event-note">' + escHtml(ev.note) + '</div>' : '';
         var regHtml    = ev.url
           ? '<a href="' + escHtml(ev.url) + '" class="cal-list-register" target="_blank" rel="noopener">'
             + escHtml(ev.urlLabel || 'Register') + ' <span aria-hidden="true">→</span></a>' : '';
@@ -147,6 +151,7 @@
           + '<div class="cal-list-event-meta">' + escHtml(ev.time) + ' &nbsp;·&nbsp; ' + escHtml(ev.location) + '</div>'
           + addrHtml
           + descHtml
+          + noteHtml
           + regHtml
           + '</div>'
           + '</div>';
@@ -224,15 +229,17 @@
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=1407+S.+Main+Chapel+Way+Gambrills+MD',
     },
     {
-      date:        new Date(2026, 10, 28),  /* Nov 28 2026 */
-      title:       'Friendsgiving @ The Winery',
-      subtitle:    'An Evening of Gratitude, Connection & Celebration',
+      date:        new Date(2027, 4, 30),  /* May 30 2027 */
+      title:       'Honoring Those Who Care',
+      subtitle:    'A Family Caregiver Appreciation Reception',
       color:       'sage',
-      time:        '1:00 – 4:00 PM',
+      time:        '1:00 – 3:00 PM',
       location:    'The Winery at Bull Run',
       address:     '15950 Lee Highway, Centreville, VA 20120 · Ph: 703-815-2233',
-      description: 'This event has been postponed. After coordinating with the winery, we are rescheduling our gathering for a later date — a new date will be announced soon. All refunds have been processed. Thank you for your understanding and continued support.',
-      seats:       'Postponed',
+      description: 'An afternoon of appreciation, recognition and connection, honoring the family caregivers in our community.',
+      note:        'Nomination and invitation details coming soon.',
+      comingSoon:  true,
+      seats:       'Save the Date',
       mapsUrl:     'https://www.google.com/maps/search/?api=1&query=15950+Lee+Highway+Centreville+VA+20120',
     },
   ];
@@ -270,11 +277,15 @@
       ? '<div class="upcoming-event-subtitle">' + esc(ev.subtitle) + '</div>' : '';
     var descHtml    = ev.description
       ? '<div class="upcoming-event-desc">' + esc(ev.description) + '</div>' : '';
+    var noteHtml    = ev.note
+      ? '<div class="upcoming-event-note" data-testid="upcoming-event-note">' + esc(ev.note) + '</div>' : '';
 
     var actionsHtml = '';
     if (ev.url) {
       actionsHtml += '<a href="' + esc(ev.url) + '" class="upcoming-event-register" target="_blank" rel="noopener">'
         + esc(ev.urlLabel || 'Register') + ' →</a>';
+    } else if (ev.comingSoon) {
+      actionsHtml += '<span class="upcoming-event-details-link is-disabled" role="link" aria-disabled="true" tabindex="-1" data-testid="upcoming-event-details-disabled">More Details →</span>';
     } else {
       actionsHtml += '<a href="/events/" class="upcoming-event-details-link">More Details →</a>';
     }
@@ -291,6 +302,7 @@
       + '<div class="upcoming-event-meta">' + esc(ev.time) + ' &nbsp;·&nbsp; ' + esc(ev.location) + '</div>'
       + addrHtml
       + descHtml
+      + noteHtml
       + '<div class="upcoming-event-actions">' + actionsHtml + '</div>'
       + '</div>'
       + '</div>';
