@@ -6592,3 +6592,59 @@ button.gallery-item {
   .events-jumpnav-list::-webkit-scrollbar { display: none; }
   .events-jumpnav-list a { white-space: nowrap; font-size: 0.82rem; padding: 7px 14px; }
 }
+
+/* ====== Community Partners (sponsor wall) — Past Events ====== */
+.community-partners {
+  margin-top: 44px;
+  padding-top: 34px;
+  border-top: 1px solid rgba(248, 164, 145, 0.45);
+  text-align: center;
+}
+.community-partners-head { max-width: 640px; margin: 0 auto 26px; }
+.community-partners-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #4A4A4A;
+  margin: 0 0 8px;
+  letter-spacing: 0.01em;
+}
+.community-partners-sub {
+  font-family: "Lato", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: #6f6a67;
+  margin: 0;
+}
+.community-partners-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+.community-partner {
+  background: #fdf8f6;
+  border: 1px solid rgba(74, 74, 74, 0.08);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 18px;
+  min-height: 96px;
+}
+.community-partner img {
+  max-width: 100%;
+  max-height: 62px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+@media (max-width: 1000px) {
+  .community-partners-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 620px) {
+  .community-partners-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .community-partner { min-height: 84px; padding: 12px 14px; }
+}
