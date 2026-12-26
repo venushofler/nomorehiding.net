@@ -65,17 +65,31 @@ document.addEventListener('DOMContentLoaded', function () {
 
   var currentCategory = categoryEl.textContent.trim();
 
-  // Posts in same category, excluding current
-  var related = NMH_POSTS.filter(function (post) {
-    return post.category === currentCategory &&
-           post.url.replace(/\/?$/, '/') !== currentPath;
-  }).slice(0, 3);
+  // Build up to 3 related posts, excluding the current post and
+  // de-duplicated by URL. NMH_POSTS intentionally lists the blog hero
+  // posts twice (a normal entry and a "-grid" entry) so they appear in
+  // both the blog hero and the More Stories grid; without this de-dup
+  // those repeats surface here as duplicate "You Might Also Like" links.
+  function pickRelated(matches) {
+    var seen = {}, out = [];
+    for (var i = 0; i < NMH_POSTS.length && out.length < 3; i++) {
+      var post = NMH_POSTS[i];
+      var url  = post.url.replace(/\/?$/, '/');
+      if (url === currentPath) continue;   // never link to the current post
+      if (seen[url]) continue;             // never list the same post twice
+      if (!matches(post)) continue;
+      seen[url] = true;
+      out.push(post);
+    }
+    return out;
+  }
 
-  // Fall back to most recent posts if no category matches
+  // Same category first; fall back to most recent posts if none match.
+  var related = pickRelated(function (post) {
+    return post.category === currentCategory;
+  });
   if (related.length === 0) {
-    related = NMH_POSTS.filter(function (post) {
-      return post.url.replace(/\/?$/, '/') !== currentPath;
-    }).slice(0, 3);
+    related = pickRelated(function () { return true; });
   }
 
   if (related.length === 0) {
