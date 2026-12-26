@@ -6648,3 +6648,13 @@ button.gallery-item {
   .community-partners-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .community-partner { min-height: 84px; padding: 12px 14px; }
 }
+
+/* Team placeholder initials — shown until a headshot image is added at the card's src path */
+.team-photo-initials {
+  font-family: var(--font-serif);
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  opacity: 0.35;
+  letter-spacing: 1px;
+}
