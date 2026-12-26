@@ -761,6 +761,18 @@
   }
 }
 
+@media (min-width: 1920px) {
+  .blog-hero {
+    min-height: 700px;
+  }
+}
+
+@media (min-width: 2560px) {
+  .blog-hero {
+    min-height: 780px;
+  }
+}
+
 /* ── Slide container ── */
 .blog-hero-slides {
   position: absolute;
@@ -2414,14 +2426,29 @@ button.gallery-item {
   z-index: 0;
 }
 
-@media (min-width: 1440px) {
-  .carousel-section {
-    height: 500px; /* increase to show more of the video */
+/* Large displays: grow the hero band as the viewport widens so wide/ultrawide
+   monitors don't crop the subjects into a thin strip. (.carousel-track holds the
+   hero height; the old rule here targeted a non-existent .carousel-section.) */
+@media (min-width: 1280px) {
+  .carousel-track {
+    height: 560px;
   }
+}
 
-  .carousel-video {
-    object-position: center top; /* keep subjects’ heads in frame */
+@media (min-width: 1920px) {
+  .carousel-track {
+    height: 660px;
   }
+}
+
+@media (min-width: 2560px) {
+  .carousel-track {
+    height: 760px;
+  }
+}
+
+.carousel-video {
+  object-position: center top; /* keep subjects’ heads in frame */
 }
 
 .carousel-overlay {
