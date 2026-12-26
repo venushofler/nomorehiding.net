@@ -6658,3 +6658,65 @@ button.gallery-item {
   opacity: 0.35;
   letter-spacing: 1px;
 }
+
+/* Relocated Community Partners band (moved below the page nav) —
+   drop the inter-section divider so it reads as a clean standalone band. */
+.community-partners-band .community-partners {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+/* Option A: white "featured partners" band so the relocated section stands
+   out from the blush gallery sections above and below it. */
+.community-partners-band {
+  background: #ffffff;
+}
+.community-partners-band .community-partner {
+  background: #ffffff;
+  border: 1px solid #efe6e2;
+  box-shadow: 0 1px 4px rgba(60, 40, 30, 0.06);
+}
+
+/* Past Events hero — photo variant (featured group photo, mirrors contact-hero). */
+.page-hero--photo {
+  padding: 0;
+  min-height: 520px;
+  display: flex;
+  align-items: flex-end;
+}
+.page-hero--photo::after { display: none; }
+.page-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.page-hero-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+}
+.page-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.52) 100%);
+}
+.page-hero--photo .page-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  padding: 0 var(--section-pad-h) 3.25rem;
+}
+.page-hero--photo .page-hero-eyebrow { color: var(--color-salmon-text); text-shadow: 0 1px 6px rgba(0,0,0,0.45); }
+.page-hero--photo .page-hero-title { color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,0.3); }
+.page-hero--photo .page-hero-subtitle { color: rgba(255,255,255,0.92); text-shadow: 0 1px 6px rgba(0,0,0,0.25); }
+@media (max-width: 768px) {
+  .page-hero--photo { min-height: 380px; }
+  .page-hero--photo .page-hero-inner { padding: 0 1.25rem 2.5rem; }
+}
+@media (max-width: 480px) {
+  .page-hero--photo { min-height: 300px; }
+  .page-hero--photo .page-hero-inner { padding: 0 1rem 2rem; }
+}
