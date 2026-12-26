@@ -34,7 +34,7 @@
   --space-2xl:  100px;
 
   /* Section padding (used in components.css) */
-  --section-pad-v:  100px;
+  --section-pad-v:  64px;
   --section-pad-h:  64px;
 
   /* Border radius */
@@ -385,14 +385,14 @@ strong {
 @media (max-width: 1100px) {
   :root {
     --section-pad-h: 40px;
-    --section-pad-v: 80px;
+    --section-pad-v: 56px;
   }
 }
 
 @media (max-width: 768px) {
   :root {
     --section-pad-h: 24px;
-    --section-pad-v: 60px;
+    --section-pad-v: 48px;
   }
 
   h1 { font-size: clamp(34px, 8vw, 56px); }
@@ -402,7 +402,7 @@ strong {
 @media (max-width: 480px) {
   :root {
     --section-pad-h: 20px;
-    --section-pad-v: 48px;
+    --section-pad-v: 40px;
   }
 
   h1 { font-size: 34px; }

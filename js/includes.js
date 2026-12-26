@@ -26,9 +26,16 @@
     <a href="/index.html"               data-nav="home">Home</a>
     <a href="/start-here/"          data-nav="start-here">Start Here</a>
     
-    <a href="/events/"              data-nav="events">Events</a>
+    <div class="nav-dropdown-wrap">
+      <a href="/events/" data-nav="events" aria-haspopup="true">Events</a>
+      <div class="nav-dropdown" role="menu">
+        <a href="/events/" role="menuitem">All Events</a>
+        <a href="/events/past-events/" data-nav="past-events" role="menuitem">Past Events Gallery</a>
+      </div>
+    </div>
     <a href="/blog/"          data-nav="blog">Blog</a>
     <a href="/community-partners/"  data-nav="community-partners">Community Partners</a>
+    <a href="/eldercare-hub/"       data-nav="eldercare-hub">Eldercare Hub</a>
     <a href="/about/"               data-nav="about">About</a>
     <a href="/contact/"             data-nav="contact" class="nav-cta">Contact</a>
   </div>
@@ -44,9 +51,11 @@
   <a href="/index.html"               data-nav="home">Home</a>
   <a href="/start-here/"          data-nav="start-here">Start Here</a>
   <a href="/about/"               data-nav="about">About</a>
-  <a href="/events/"              data-nav="events">Events</a>
+  <a href="/events/" data-nav="events">Events</a>
+  <a href="/events/past-events/" data-nav="past-events" class="nav-mobile-sub">Past Events Gallery</a>
   <a href="/blog/"          data-nav="blog">Blog</a>
   <a href="/community-partners/"  data-nav="community-partners">Community Partners</a>
+  <a href="/eldercare-hub/"       data-nav="eldercare-hub">Eldercare Hub</a>
   <a href="/contact/"             data-nav="contact">Contact</a>
 </div>
   `;
@@ -101,8 +110,10 @@
         <a href="/start-here/">Start Here</a>
         <a href="/about/">About</a>
         <a href="/events/">Events</a>
+        <a href="/events/past-events/" class="footer-sublink">Past Events Gallery</a>
         <a href="/blog/">Blog</a>
         <a href="/community-partners/">Community Partners</a>
+        <a href="/eldercare-hub/">Eldercare Hub</a>
         <a href="/contact/">Contact</a>
       </div>
     </div>

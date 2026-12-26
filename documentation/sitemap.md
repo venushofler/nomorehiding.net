@@ -77,6 +77,7 @@ All links on every page, current slugs, and new slugs for migration.
 | Color Outside the Lines — Sip, Snack & Paint | `https://www.eventbrite.com/e/color-outside-the-lines-a-sip-snack-paint-experience-tickets-1992692301315` | External | —                          |
 | Events (body link)                           | `/events/`                                                                                                | Internal | `/events/`                 |
 | Friendsgiving at The Winery                  | `https://www.eventbrite.com/e/friendsgiving-the-winery-tickets-1998302663058`                             | External | —                          |
+| Past Events Gallery                          | `/events/past-events/`                                                                                     | Internal | `/events/past-events/` |
 | Meet Renetta                                 | `/about/#meet-renetta`                                                                                    | Internal | `/about/#meet-renetta`     |
 | Start Here (body link)                       | `/start-here/`                                                                                            | Internal | `/start-here/`             |
 | View Events Calendar                         | `/events/#events-calendar`                                                                                | Internal | `/events/#events-calendar` |
@@ -129,6 +130,16 @@ All links on every page, current slugs, and new slugs for migration.
 | Color Outside the Lines — Sip, Snack & Paint | `https://www.eventbrite.com/e/color-outside-the-lines-a-sip-snack-paint-experience-tickets-1992692301315` | External | —        |
 | Events Calendar                              | `#events-calendar`                                                                                        | Anchor   | —        |
 | Friendsgiving at The Winery                  | `https://www.eventbrite.com/e/friendsgiving-the-winery-tickets-1998302663058`                             | External | —        |
+
+
+#### Events → Past Events Gallery (new)
+
+**New slug:** `/events/past-events/` · linked from the Events page (flyer CTA).
+
+| Section (on page) | Image folder |
+| --- | --- |
+| Community Brunch & Networking Gathering *(placeholder title)* | `/images/past-events/community-gathering/` (+ `/thumbs/`) |
+| Vision Board Party | `/images/past-events/vision-board-party/` (+ `/thumbs/`) |
 
 ---
 
