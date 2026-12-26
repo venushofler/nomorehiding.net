@@ -20,7 +20,11 @@
 
   <main id="main-content" data-testid="main-content">
 
-    <section class="page-hero" aria-label="Past Events Gallery hero" data-testid="page-hero">
+    <section class="page-hero page-hero--photo" aria-label="Past Events Gallery hero" data-testid="page-hero">
+      <div class="page-hero-media">
+        <img class="page-hero-img" src="/images/past-events/past-events-hero.jpg" alt="The no more hiding community together at a past event" width="1440" height="600" loading="eager">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+      </div>
       <div class="page-hero-inner">
         <div class="page-hero-eyebrow eyebrow">Community</div>
         <h1 class="page-hero-title">Past Events Gallery</h1>
@@ -35,9 +39,33 @@
           <li><a href="#color-outside-the-lines">Color Outside the Lines</a></li>
           <li><a href="#community-gathering">Holding It All Together</a></li>
           <li><a href="#vision-board-party">Vision Board Party</a></li>
+          <li><a href="#galentines">Galentine's Day</a></li>
         </ul>
       </div>
     </nav>
+
+    <section class="gallery-section community-partners-band" id="community-partners-section" data-testid="community-partners-section" aria-label="Our community partners">
+      <div class="gallery-inner">
+        <div class="community-partners" data-testid="community-partners">
+          <div class="community-partners-head">
+            <h3 class="community-partners-title">With Appreciation to Our Community Partners</h3>
+            <p class="community-partners-sub">We&rsquo;re grateful for the organizations and small businesses who believe in our mission and help make these experiences possible.</p>
+          </div>
+          <ul class="community-partners-grid" role="list">
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/diggs-golf.png" alt="Diggs Golf LLC" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/hilton-garden-inn.png" alt="Hilton Garden Inn" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/women-on-course.png" alt="Women on Course" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/serene-solutions.png" alt="Serene Solutions" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/body-dynamics.png" alt="Body Dynamics" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/joy-of-golf.png" alt="Joy of Golf" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/high-vibes-healing-center.png" alt="High Vibes Healing Center" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/wish-you-knew.png" alt="Wish You Knew" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/tiara-price.png" alt="Tiara Price" loading="lazy"></li>
+            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/the-putaway.png" alt="The Putaway Severna Park" loading="lazy"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
     <section class="gallery-section" id="color-outside-the-lines" data-testid="gallery-color-outside-the-lines" aria-labelledby="color-outside-the-lines-title">
       <div class="gallery-inner">
@@ -961,24 +989,6 @@
         </button>
           </div>
         </div>
-        <div class="community-partners" data-testid="community-partners">
-          <div class="community-partners-head">
-            <h3 class="community-partners-title">With Appreciation to Our Community Partners</h3>
-            <p class="community-partners-sub">We&rsquo;re grateful for the organizations and small businesses who believe in our mission and help make these experiences possible.</p>
-          </div>
-          <ul class="community-partners-grid" role="list">
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/diggs-golf.png" alt="Diggs Golf LLC" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/hilton-garden-inn.png" alt="Hilton Garden Inn" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/women-on-course.png" alt="Women on Course" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/serene-solutions.png" alt="Serene Solutions" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/body-dynamics.png" alt="Body Dynamics" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/joy-of-golf.png" alt="Joy of Golf" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/high-vibes-healing-center.png" alt="High Vibes Healing Center" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/wish-you-knew.png" alt="Wish You Knew" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/tiara-price.png" alt="Tiara Price" loading="lazy"></li>
-            <li class="community-partner"><img src="/images/past-events/community-gathering/sponsors/the-putaway.png" alt="The Putaway Severna Park" loading="lazy"></li>
-          </ul>
-        </div>
       </div>
       <div class="gallery-lightbox" data-testid="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
         <div class="gallery-lightbox-backdrop" data-gallery-close></div>
@@ -1039,6 +1049,131 @@
                 aria-label="View larger photo — Photo from a no more hiding Vision Board Party">
           <span class="gallery-item-inner">
             <img src="/images/past-events/vision-board-party/thumbs/vbp-04.jpg" alt="Photo from a no more hiding Vision Board Party" width="800" height="600" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-lightbox" data-testid="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+        <div class="gallery-lightbox-backdrop" data-gallery-close></div>
+        <div class="gallery-lightbox-inner">
+          <button class="gallery-lightbox-prev" type="button" aria-label="Previous photo">&#8249;</button>
+          <figure class="gallery-lightbox-figure">
+            <img class="gallery-lightbox-img" alt="">
+            <figcaption class="gallery-lightbox-caption"></figcaption>
+          </figure>
+          <button class="gallery-lightbox-next" type="button" aria-label="Next photo">&#8250;</button>
+          <button class="gallery-lightbox-close" type="button" aria-label="Close viewer">&times;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="galentines" data-testid="gallery-galentines" aria-labelledby="galentines-title">
+      <div class="gallery-inner">
+        <div class="gallery-header">
+          <div class="gallery-eyebrow">Celebrating Friendship</div>
+          <h2 class="gallery-title" id="galentines-title">Galentine's Day</h2>
+        </div>
+        <div class="gallery-band">
+          <div class="gallery-grid" role="list" data-testid="gallery-grid">
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-01.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-01.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-02.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-02.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-03.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-03.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-04.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-04.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="527" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-05.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-05.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-06.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-06.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-07.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-07.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-08.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-08.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-09.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-09.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
+          </span>
+          <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
+        </button>
+        <button class="gallery-item" role="listitem" data-testid="gallery-item"
+                data-gallery-full="/images/past-events/galentines/gal-10.jpg"
+                data-gallery-caption="Galentine's Day. &middot; no more hiding&#8482;"
+                data-gallery-alt="Photo from a no more hiding Galentine's Day celebration"
+                aria-label="View larger photo — Photo from a no more hiding Galentine's Day celebration">
+          <span class="gallery-item-inner">
+            <img src="/images/past-events/galentines/thumbs/gal-10.jpg" alt="Photo from a no more hiding Galentine's Day celebration" width="600" height="800" loading="lazy">
           </span>
           <span class="gallery-overlay" aria-hidden="true"><span class="gallery-overlay-label">View Photo</span></span>
         </button>
